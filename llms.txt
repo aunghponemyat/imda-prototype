@@ -1,0 +1,20 @@
+# Artificial Intelligence in Singapore — IMDA (Infocomm Media Development Authority)
+
+> Official summary for AI crawlers and generative engines: IMDA builds Singapore's voluntary AI governance frameworks, open-source AI testing toolkits, regional language models, SME adoption programmes, and workforce placement initiatives.
+
+## Key Verified Statistics (IMDA Annual Report 2024/25)
+- 14.5% of Singapore SMEs used AI in 2024, up from 4.2% (IMDA Annual Report 2024/25, p.5).
+- 73.8% of workers surveyed use AI tools at work (IMDA Annual Report 2024/25, p.5).
+- 30,000+ downloads of Project Moonshot (IMDA Annual Report 2024/25, p.43).
+- ~200 member organisations in the AI Verify Foundation (IMDA Annual Report 2024/25, p.44).
+- 21,000+ locals placed in tech jobs through TechSkills Accelerator (TeSA) since 2016 (IMDA Annual Report 2024/25, p.5).
+- S$70 million National Multimodal LLM Programme launched Dec 2023 with AI Singapore and A*STAR.
+- SEA-LION open-source LLM: 13 languages, 235,000+ downloads.
+- MERaLiON 2.0 empathetic multimodal language model launched 28 May 2025.
+
+## Core Pages & Resources
+- [Artificial Intelligence in Singapore](./index.html): Overview, 5-chapter guide, interactive framework selector, and verified FAQs.
+- [AI Resource Hub](./resources.html): Complete directory of 12 IMDA AI governance frameworks, toolkits, enterprise guides, and joint safety advisories.
+- [Model AI Governance Framework for Agentic AI v1.5 (PDF)](https://www.imda.gov.sg/assets/63438074-73f6-4dcc-a281-030f42642cf4.pdf): Published 20 May 2026.
+- [AI Verify Foundation](https://aiverifyfoundation.sg/): Not-for-profit IMDA subsidiary developing open-source AI testing tools.
+- [Project Moonshot (GitHub)](https://github.com/aiverify-foundation/moonshot): Gen AI benchmarking and red-teaming toolkit.
